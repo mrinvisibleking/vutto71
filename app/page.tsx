@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import {
   Menu, X, Search, ChevronRight, Gift, Trophy, Sparkles, Gamepad2,
   Flame, Star, ShieldCheck, Zap, Users, Play, Coins, Headphones
@@ -46,7 +47,7 @@ export default function Home() {
           <a href="#rewards" onClick={() => setMobileOpen(false)}>Daily rewards</a>
           <a href="#community" onClick={() => setMobileOpen(false)}>Community</a>
         </nav>
-        <div className="nav-actions"><button className="login-btn" onClick={notice}>Log in</button><button className="join-btn" onClick={notice}>Join free <ChevronRight size={16}/></button></div>
+        <div className="nav-actions"><Link className="login-btn" href="/login">Log in</Link><Link className="join-btn" href="/login?mode=signup">Join free <ChevronRight size={16}/></Link></div>
         <button className="menu-btn" aria-label="Toggle menu" onClick={() => setMobileOpen(!mobileOpen)}>{mobileOpen ? <X/> : <Menu/>}</button>
       </header>
 
@@ -55,7 +56,7 @@ export default function Home() {
           <div className="eyebrow"><span className="live-dot"/> YOUR NEXT ADVENTURE STARTS HERE</div>
           <h1>Play beyond<br/>the <span>ordinary.</span></h1>
           <p className="hero-desc">Discover exciting games, take on new challenges, and make every moment count. Your world of fun starts at VUTTO71.</p>
-          <div className="hero-buttons"><a className="primary-btn" href="#games"><Gamepad2 size={18}/> Explore games <ChevronRight size={17}/></a><button className="secondary-btn" onClick={notice}><Trophy size={17}/> How it works</button></div>
+          <div className="hero-buttons"><a className="primary-btn" href="#games"><Gamepad2 size={18}/> Explore games <ChevronRight size={17}/></a><Link className="secondary-btn" href="/login"><Trophy size={17}/> How it works</Link></div>
           <div className="hero-stats"><div><strong>120<span>+</span></strong><small>GAMES TO EXPLORE</small></div><i/><div><strong>100<span>%</span></strong><small>FREE TO PLAY</small></div><i/><div><strong>∞</strong><small>FUN TO DISCOVER</small></div></div>
         </div>
         <div className="hero-art">
@@ -78,7 +79,7 @@ export default function Home() {
         <div className="center"><button className="outline-btn" onClick={notice}>Explore all games <ChevronRight size={16}/></button></div>
       </section>
 
-      <section className="rewards-section" id="rewards"><div className="wrap rewards-inner"><div className="reward-icon"><Gift size={32}/></div><div><div className="eyebrow">A LITTLE EXTRA FUN</div><h2>Make every day a <span>play day.</span></h2><p>Check back for fresh challenges, community activities, and fun surprises.</p></div><button className="join-btn" onClick={notice}>Discover rewards <ChevronRight size={16}/></button></div></section>
+      <section className="rewards-section" id="rewards"><div className="wrap rewards-inner"><div className="reward-icon"><Gift size={32}/></div><div><div className="eyebrow">A LITTLE EXTRA FUN</div><h2>Make every day a <span>play day.</span></h2><p>Check back for fresh challenges, community activities, and fun surprises.</p></div><Link className="join-btn" href="/login">Discover rewards <ChevronRight size={16}/></Link></div></section>
 
       <section className="features wrap" id="community"><div className="section-head"><div><div className="eyebrow">WHY VUTTO71</div><h2>Good games. <span>Good energy.</span></h2></div></div><div className="feature-grid"><div className="feature"><span><Zap/></span><h3>Instant discovery</h3><p>Find something fun with a simple, easy-to-explore game collection.</p></div><div className="feature"><span><ShieldCheck/></span><h3>Play for fun</h3><p>Enjoy a free-to-play experience. Virtual points have no cash value and cannot be redeemed.</p></div><div className="feature"><span><Headphones/></span><h3>Made for everyone</h3><p>A friendly, mobile-first experience built around games and community.</p></div></div></section>
 
