@@ -12,3 +12,7 @@ A mobile-first free-to-play gaming discovery experience. Virtual points are non-
 `npm install` then `npm run dev`.
 
 Authentication, database, user profiles, and admin tools are planned for later phases and are not active in this first visual prototype.
+
+
+## Vercel project
+The Vercel project uses this `src/` directory as its application root.
