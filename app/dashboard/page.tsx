@@ -28,7 +28,7 @@ export default async function DashboardPage() {
         </div>
         <div className="member-grid">
           <section className="member-panel"><div className="panel-heading"><h2>Recent points activity</h2><span>Demo ledger</span></div>{transactions?.length ? <ul className="transaction-list">{transactions.map((item,i)=><li key={i}><span><b>{item.reason}</b><small>{new Date(item.created_at).toLocaleString()}</small></span><strong className={item.amount >= 0 ? "positive" : "negative"}>{item.amount > 0 ? "+" : ""}{item.amount}</strong></li>)}</ul> : <p className="member-muted">Your activity will appear here.</p>}</section>
-          <section className="member-panel"><div className="panel-heading"><h2>Invite friends</h2><span>Referral code</span></div><div className="referral-code">{profile?.referral_code ?? "Not available"}</div><p className="member-muted">Share this code when friends create an account. Referral rewards are not enabled yet.</p><button className="copy-referral" onClick="copy-placeholder">Your referral code</button></section>
+          <section className="member-panel"><div className="panel-heading"><h2>Invite friends</h2><span>Referral code</span></div><div className="referral-code">{profile?.referral_code ?? "Not available"}</div><p className="member-muted">Share this code when friends create an account. Referral rewards are not enabled yet.</p><p className="referral-hint">Copy the code above and share it with a friend.</p></section>
         </div>
         <Link href="/" className="back-home">← Explore games</Link>
       </section>
